@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Ассистент КЦ | Банкротство ФЛ</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">🏦</div>
+            <h1>Ассистент менеджера КЦ</h1>
+            <p class="subtitle">Банкротство физических лиц — быстрые подсказки для консультации</p>
+            <div class="badge">
+                <span class="dot"></span>
+                GigaChat Online
+            </div>
+        </header>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <button class="quick-btn" data-topic="children">👶 Дети и опека</button>
+            <button class="quick-btn" data-topic="property">🏠 Единственное жильё</button>
+            <button class="quick-btn" data-topic="collectors">📞 Коллекторы</button>
+            <button class="quick-btn" data-topic="business">💼 ИП и бизнес</button>
+            <button class="quick-btn" data-topic="price">💰 Стоимость</button>
+            <button class="quick-btn" data-topic="guarantees">✅ Гарантии</button>
+            <button class="quick-btn" data-topic="mortgage">🏚️ Ипотека</button>
+            <button class="quick-btn" data-topic="mfc">🏢 Через МФЦ</button>
+            <button class="quick-btn" data-topic="income">📈 Высокий доход</button>
+            <button class="quick-btn" data-topic="car">🚗 Автомобиль</button>
+        </div>
+
+        <!-- Info Banner -->
+        <div class="info-banner">
+            <span class="icon">💡</span>
+            <span>Я помогу найти правильную формулировку для разговора с клиентом, подскажу что проверить и приведу реальный кейс. Просто опишите ситуацию клиента или выберите тему выше.</span>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message assistant">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Здравствуйте! Я AI-ассистент для консультаций по банкротству физлиц.</p>
+                        <p>Опишите ситуацию клиента — я подскажу:</p>
+                        <ul>
+                            <li>Как правильно ответить клиенту</li>
+                            <li>Что проверить юристу</li>
+                            <li>Какой кейс компании подходит</li>
+                        </ul>
+                        <p><strong>С чего начнём?</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typing Indicator -->
+            <div class="message assistant" id="typingIndicator" style="display: none;">
+                <div class="message-avatar">🤖</div>
+                <div class="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- Input -->
+            <div class="chat-input-container">
+                <div class="chat-input-wrapper">
+                    <textarea
+                        id="messageInput"
+                        placeholder="Опишите ситуацию клиента..."
+                        rows="1"
+                    ></textarea>
+                    <button class="send-btn" id="sendBtn" title="Отправить">
+                        ➤
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
